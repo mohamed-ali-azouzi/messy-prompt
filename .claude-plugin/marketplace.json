@@ -1,0 +1,7 @@
+{
+  "name": "local-plugins",
+  "owner": { "name": "local" },
+  "plugins": [
+    { "name": "messy-prompt", "source": "./messy-prompt", "description": "/messy-prompt <rough prompt>: rewrites it into a clearer prompt and lets you pick which version to send" }
+  ]
+}
