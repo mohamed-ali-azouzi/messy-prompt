@@ -1,0 +1,6 @@
+{
+  "name": "messy-prompt",
+  "version": "0.1.0",
+  "description": "/messy-prompt <rough prompt>: rewrites it into a clearer prompt and lets you pick which version to send",
+  "types": "./types/index.d.ts"
+}
