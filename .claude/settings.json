@@ -1,0 +1,6 @@
+{
+  "extraKnownMarketplaces": {
+    "local-plugins": { "source": { "source": "github", "repo": "mohamed-ali-azouzi/messy-prompt" } }
+  },
+  "enabledPlugins": { "messy-prompt@local-plugins": true }
+}
